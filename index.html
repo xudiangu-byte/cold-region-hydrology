@@ -13,10 +13,11 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="寒区水文与灾害研究团队">
     <meta property="og:description" content="积雪、冰川、冻土驱动的寒区水文过程与灾害机理研究，覆盖野外观测、遥感反演、模型模拟与监测预警。">
-    <!-- TODO: og:url 与 og:image 建议改为完整绝对地址，例如 https://<你的域名>/images/og-cover.jpg -->
-    <meta property="og:image" content="images/og-cover.jpg">
+    <meta property="og:url" content="https://xudiangu-byte.github.io/cold-region-hydrology/">
+    <meta property="og:image" content="https://xudiangu-byte.github.io/cold-region-hydrology/images/og-cover.jpg">
     <meta name="twitter:card" content="summary_large_image">
 
+    <link rel="canonical" href="https://xudiangu-byte.github.io/cold-region-hydrology/">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -52,7 +53,7 @@
     <!-- 导航栏 -->
     <nav class="nav" aria-label="主导航">
         <div class="container nav-box">
-            <a href="#home" class="active">首页</a>
+            <a href="#home" class="active" aria-current="location">首页</a>
             <a href="#research">研究方向</a>
             <a href="#products">核心工作</a>
             <a href="#team">团队成员</a>
@@ -61,24 +62,14 @@
         </div>
     </nav>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
 
     <!-- Banner -->
     <section class="banner" id="home">
 
         <!-- 动态视频背景（装饰性，无音轨） -->
-        <video
-            class="banner-video"
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            aria-hidden="true"
-            tabindex="-1"
-        >
-            <source src="video/banner.mp4" type="video/mp4">
-        </video>
+        <video class="banner-video" data-src="video/banner.mp4" muted loop playsinline
+            preload="none" aria-hidden="true" tabindex="-1"></video>
 
         <!-- 深色遮罩 -->
         <div class="banner-mask"></div>
@@ -97,6 +88,7 @@
             <div class="buttons">
                 <a href="#research" class="btn white">查看研究方向</a>
                 <a href="#team" class="btn border">查看团队成员</a>
+                <button type="button" class="btn border video-toggle" hidden>暂停背景视频</button>
             </div>
 
         </div>
@@ -282,7 +274,7 @@
                 </div>
             </div>
 
-            <p class="stat-note">统计截至 2026 年 11 月，完整论文清单可向团队索取。</p>
+            <p class="stat-note">统计截至 2026 年 11 月。<a href="https://github.com/xudiangu-byte/cold-region-hydrology/blob/main/publications.md">查看代表性论文及 DOI</a></p>
         </div>
     </section>
 

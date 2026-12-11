@@ -8,25 +8,20 @@ Cold Region Hydrology and Hazards Research Group Website
 
 ## 修改后如何发布
 
-本站不需要安装 git，直接用 GitHub 网页上传即可：
+单个文件可在 GitHub 中打开，点击铅笔图标编辑，再提交到 `main`。同时更新页面和素材时，可用 **Add file → Upload files** 上传改动文件，保留 `css/`、`js/`、`images/` 和 `video/` 等相对路径。有 Git 工作副本时，也可提交后运行 `git push origin main`。
 
-1. 打开仓库页面，点右侧 **Add file → Upload files**
-2. 打开桌面上的 `impact-lab-上传` 文件夹，全选里面所有内容，拖进上传区
-3. 等文件列表出现后，点下方 **Commit changes**
-4. 等 1–2 分钟，Pages 自动重新构建
-
-若浏览器仍显示旧版，按 `Ctrl + F5` 强制刷新——HTML 与 CSS 会被浏览器缓存。
+在仓库的 **Actions** 中查看 **pages build and deployment** 是否成功，再打开网站检查。若浏览器仍显示旧版，可按 `Ctrl + F5` 强制刷新。
 
 ## 文件说明
 
 | 路径 | 说明 |
 | --- | --- |
 | `index.html` | 页面结构与全部文案 |
-| `css/style.css` | 样式、字号体系、响应式断点（980px / 620px） |
-| `js/app.js` | 导航吸顶阴影、滚动高亮、页脚年份 |
-| `images/` | 配图，已压缩至约 1.7 MB |
+| `css/style.css` | 样式、字号与响应式布局 |
+| `js/app.js` | 导航高亮、视频播放控制与页脚年份 |
+| `images/` | 标识、分享封面和研究方向配图 |
 | `video/banner.mp4` | 首屏背景视频 |
-| `publications.md` | 代表性论文清单（资料留存，不参与页面渲染） |
+| `publications.md` | 首页科研成果区链接的代表性论文清单 |
 
 ## 待补充
 
