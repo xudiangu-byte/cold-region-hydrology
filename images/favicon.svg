@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="寒区水文与灾害研究团队">
+  <defs>
+    <clipPath id="c"><circle cx="32" cy="32" r="29"/></clipPath>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="#163c68"/>
+  <circle cx="32" cy="32" r="29" fill="#2f6fb0"/>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="64" height="64" fill="#dceafa"/>
+    <!-- 远山 -->
+    <path d="M0 40 L14 22 L24 34 L34 18 L48 38 L64 26 L64 64 L0 64 Z" fill="#9dc0e0"/>
+    <!-- 近山 -->
+    <path d="M0 48 L12 34 L22 44 L32 30 L44 44 L54 34 L64 44 L64 64 L0 64 Z" fill="#5d8fc2"/>
+    <!-- 雪盖 -->
+    <path d="M12 34 L17.4 40.6 L14 42 L12 39.6 L10 42 L6.6 40.6 Z" fill="#ffffff"/>
+    <path d="M32 30 L37.4 36.6 L34 38 L32 35.6 L30 38 L26.6 36.6 Z" fill="#ffffff"/>
+    <!-- 水流 -->
+    <path d="M0 52 C10 46 18 58 28 52 C38 46 46 58 64 50 L64 64 L0 64 Z" fill="#3b78b6"/>
+  </g>
+  <!-- 雪花 -->
+  <g stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.95">
+    <path d="M32 12 V20 M28 14 L36 18 M36 14 L28 18"/>
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.55"/>
+</svg>
