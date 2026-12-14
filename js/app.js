@@ -38,36 +38,22 @@
     window.addEventListener("resize", updateNavigation);
 
     const video = document.querySelector(".banner-video");
-    const toggle = document.querySelector(".video-toggle");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-    function playVideo() {
-        if (!video.hasAttribute("src")) video.src = video.dataset.src;
-        video.play().catch(() => {
-            toggle.hidden = true;
-        });
-    }
 
     function applyMotionPreference() {
         if (reducedMotion.matches) {
+            video.autoplay = false;
             video.pause();
-            toggle.hidden = true;
         } else {
-            playVideo();
+            video.hidden = false;
+            video.autoplay = true;
+            video.play().catch(() => {
+                // 浏览器限制自动播放时使用静态背景。
+                if (video.paused) video.hidden = true;
+            });
         }
     }
 
-    toggle.addEventListener("click", () => {
-        if (video.paused) playVideo();
-        else video.pause();
-    });
-    video.addEventListener("playing", () => {
-        toggle.hidden = reducedMotion.matches;
-        toggle.textContent = "暂停背景视频";
-    });
-    video.addEventListener("pause", () => {
-        toggle.textContent = "播放背景视频";
-    });
     reducedMotion.addEventListener("change", applyMotionPreference);
     applyMotionPreference();
 })();
