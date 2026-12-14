@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>科研成果 | 寒区水文与灾害研究团队</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css?v=1214">
+    <link rel="stylesheet" href="css/research.css?v=1214">
+</head>
+<body class="detail-page">
+    <header class="detail-header">
+        <div class="container">
+            <a class="brand-link" href="index.html"><img src="images/logo.png" width="52" height="52" alt="">寒区水文与灾害研究团队</a>
+            <nav aria-label="站内导航">
+                <a href="index.html">首页</a>
+                <a href="index.html#team">团队成员</a>
+                <a href="index.html#achievement">最新成果</a>
+                <a href="index.html#contact">联系我们</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container reading">
+        <a class="back" href="index.html#achievement">← 返回首页最新成果</a>
+        <div id="archive">
+            <h1>成果列表</h1>
+            <div class="results-grid" data-results></div>
+        </div>
+        <article class="paper" id="paper" hidden>
+            <a class="more" href="results.html">全部成果 →</a>
+            <p class="journal"></p>
+            <h1></h1>
+            <p class="byline"></p>
+            <div class="cover"></div>
+            <p class="photo-caption" hidden></p>
+            <h2>研究背景</h2>
+            <p data-field="background"></p>
+            <h2>研究方法</h2>
+            <p data-field="methods"></p>
+            <h2>主要发现</h2>
+            <p data-field="findings"></p>
+            <div class="source-row">
+                <a class="source" target="_blank" rel="noopener" hidden>阅读原文 ↗</a>
+            </div>
+        </article>
+        <script src="js/results.js?v=1214" defer></script>
+    </main>
+    <footer>寒区水文与灾害研究团队 · Cold Region Hydrology and Hazards Research Group</footer>
+</body>
+</html>
